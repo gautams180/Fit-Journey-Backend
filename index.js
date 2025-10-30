@@ -142,4 +142,9 @@ server.listen(PORT, "0.0.0.0", () => {
   logger.info(`🚀 Server listening on ${PORT}`);
 });
 
+/**
+ * Node v22.17.1
+ * NPM v10.9.2
+ */
+
 module.exports = app;
